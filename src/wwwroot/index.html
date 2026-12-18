@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>FinTech Lab</title>
+  <link href="style.css" rel="stylesheet">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <strong><span class="mark" aria-hidden="true">∑</span>FinTech Lab</strong>
+      <span class="tag">Interactive accounting</span>
+    </header>
+    <h1>The wallet balance</h1>
+    <p class="intro">Change one transaction at a time and follow the balance sheet.</p>
+    <p id="error" role="alert"></p>
+    <div class="row chapter">
+      <label>Lesson &nbsp; <select id="lessons"></select></label>
+      <button id="reset">Reset example</button>
+    </div>
+    <div class="split">
+      <section>
+        <div class="row"><h2>Transactions</h2><small>Whole units</small></div>
+        <div id="inputs"></div>
+      </section>
+      <section class="balance" aria-live="polite">
+        <div class="row"><h2>Balance sheet</h2><b id="status"></b></div>
+        <div class="equation">
+          <div><small>Assets</small><strong id="assets"></strong></div><i>=</i>
+          <div><small>Liabilities</small><strong id="liabilities"></strong></div><i>+</i>
+          <div><small>Equity</small><strong id="equity"></strong></div>
+        </div>
+        <div class="bar" id="cash"></div>
+        <div class="bar"><span id="claims"></span><span id="owned"></span></div>
+        <div class="key"><span>Cash</span><span>Payable</span><span>Equity</span></div>
+        <p id="note"></p>
+      </section>
+    </div>
+    <footer>Local demo &nbsp; / &nbsp; Synthetic examples only</footer>
+  </main>
+</body>
+</html>
